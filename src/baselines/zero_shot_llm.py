@@ -90,7 +90,8 @@ def classify_text(client: OpenAI, text: str, model: str) -> str:
 
 
 def run_validation(client: OpenAI, model: str, limit: int | None = None) -> None:
-    df = pd.read_csv(REPO_ROOT / "data" / "processed" / "validation.csv")
+    val_path = REPO_ROOT / "data" / "simulated" / "saudi_sim_val.csv"
+    df = pd.read_csv(val_path)
     if limit:
         df = df.head(limit).copy()
 
@@ -105,6 +106,7 @@ def run_validation(client: OpenAI, model: str, limit: int | None = None) -> None
     metrics = {
         "model": model,
         "split": "validation",
+        "val_file": "data/simulated/saudi_sim_val.csv",
         "num_samples": len(df),
         "invalid_predictions": invalid_count,
         "macro_f1": round(float(macro_f1), 4),
