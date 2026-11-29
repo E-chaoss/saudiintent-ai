@@ -1,0 +1,14 @@
+                     precision    recall  f1-score   support
+
+        track_order     0.8000    1.0000    0.8889         8
+       cancel_order     1.0000    1.0000    1.0000         8
+       change_order     1.0000    1.0000    1.0000         8
+         get_refund     1.0000    1.0000    1.0000         8
+       track_refund     1.0000    0.7500    0.8571         8
+      payment_issue     1.0000    1.0000    1.0000         8
+          complaint     1.0000    0.8750    0.9333         8
+contact_human_agent     0.8889    1.0000    0.9412         8
+
+           accuracy                         0.9531        64
+          macro avg     0.9611    0.9531    0.9526        64
+       weighted avg     0.9611    0.9531    0.9526        64

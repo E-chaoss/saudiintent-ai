@@ -97,7 +97,8 @@ slower but safe. In the demo it also shows that the system knows when it is unsu
 
 ## Version 2: trained on the simulated Saudi data
 
-> **Status: code ready, not yet trained.** Run sections 10 to 14 of the Colab notebook.
+> **Status: trained** on Google Colab (Tesla T4, about 1.5 minutes); Saudi test predictions in
+> `results/marbert_sim/predictions_saudi_test.csv` for Task 5. Model saved on Google Drive (`marbert-sim-best`).
 
 The team added simulated Saudi data (`data/simulated/`, 320 messages: 80 requests x 4 styles, no overlap
 with the Saudi test set). The files on main were split row by row, so all 47 requests in the validation file also had
@@ -120,3 +121,24 @@ For a fair comparison, every model trained on the simulated data should use the 
 Note for the data owners: in 35 of the 80 requests, the "Spelling Mistakes" message differs from the
 "Saudi Dialect" one only by hamza or taa marbuta, which `normalize_ar()` removes, so for the models the
 two messages are the same. The Saudi test set has harder typos (joined words, missing or swapped letters).
+
+### Version 2 results (validation: `saudi_sim_val_grouped.csv`, 64 messages)
+
+| Learning rate | Epochs | Validation macro-F1 | Validation accuracy |
+|---|---|---|---|
+| 2e-5 | 3 | 0.720 | 0.766 |
+| 2e-5 | 4 | 0.799 | 0.828 |
+| 3e-5 | 3 | 0.830 | 0.859 |
+| 3e-5 | 4 | 0.901 | 0.906 |
+| 5e-5 | 3 | 0.937 | 0.938 |
+| **5e-5** | **4** | **0.953** | **0.953** (3 errors) |
+
+- Unlike version 1, the settings now give clearly different scores, so the grouped validation split
+  does its job.
+- The best setting is the strongest one in the grid (highest learning rate, most epochs), and its training
+  loss is still high (0.74). With only 256 training messages (16 steps per epoch) the model may still be
+  under-trained; more epochs could help. The grid was kept as agreed in the task plan, so this is noted,
+  not changed.
+- The validation set has 64 messages, so one message moves accuracy by about 1.6 points.
+- Errors: 2 `track_refund` and 1 `complaint` message (see `validation_report_best.txt`).
+- Scoring the Saudi test predictions is Task 5's job.
