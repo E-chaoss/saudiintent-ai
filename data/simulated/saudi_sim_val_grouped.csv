@@ -1,0 +1,65 @@
+id,base_request_id,text,intent,style
+SIM-001,track_order-sim-01,أرغب في الاستعلام عن موقع الشحنة الخاصة بي حالياً,track_order,MSA
+SIM-002,track_order-sim-01,أبي أعرف شحنتي وينها بالضبط الحين,track_order,Saudi Dialect
+SIM-003,track_order-sim-01,ابي اعرف شحنتي وينهاب الضبط الحين,track_order,Spelling Mistakes
+SIM-004,track_order-sim-01,أبي أعرف الـ shipment تبعي وين وصلت الحين,track_order,Arabic-English Code-switching
+SIM-005,track_order-sim-02,كم تبقى من الوقت لوصول الطرد إلى عنواني؟,track_order,MSA
+SIM-006,track_order-sim-02,كم باقي وقت ويوصل الطرد لبيتي؟,track_order,Saudi Dialect
+SIM-007,track_order-sim-02,كم باقي وقت ويوصل الطردلبيتي؟,track_order,Spelling Mistakes
+SIM-008,track_order-sim-02,كم باقي time ويوصل الـ parcel لعنواني؟,track_order,Arabic-English Code-switching
+SIM-053,cancel_order-sim-04,أرجو إلغاء جميع المنتجات الموجودة في طلبي الأخير,cancel_order,MSA
+SIM-054,cancel_order-sim-04,لو سمحتوا ألغوا كل الأغراض اللي بآخر طلب,cancel_order,Saudi Dialect
+SIM-055,cancel_order-sim-04,لو سمحتو الغو كل الاغراض اللي باخر طلب,cancel_order,Spelling Mistakes
+SIM-056,cancel_order-sim-04,لو سمحتوا سووا cancel لكل الـ items بآخر طلب,cancel_order,Arabic-English Code-switching
+SIM-057,cancel_order-sim-05,تم الطلب بالخطأ وأحتاج إلى إلغائه فوراً,cancel_order,MSA
+SIM-058,cancel_order-sim-05,طلبت بالغلط وأبيكم تلغونه الحين ضروري,cancel_order,Saudi Dialect
+SIM-059,cancel_order-sim-05,طلبت بالغلط وابيكم تلغونه الحين ضروري,cancel_order,Spelling Mistakes
+SIM-060,cancel_order-sim-05,طلبت بالخطأ وأبي cancel للـ order فوراً,cancel_order,Arabic-English Code-switching
+SIM-089,change_order-sim-03,أود تعديل الكمية المطلوبة من قطعتين إلى قطعة واحدة,change_order,MSA
+SIM-090,change_order-sim-03,أبي أعدّل الكمية أخليها حبة وحدة بدل ثنتين,change_order,Saudi Dialect
+SIM-091,change_order-sim-03,ابي اعدل الكميه اخليها حبه وحده بدل ثنتين,change_order,Spelling Mistakes
+SIM-092,change_order-sim-03,أبي أعدّل الـ quantity من ثنتين لواحدة,change_order,Arabic-English Code-switching
+SIM-093,change_order-sim-04,اخترت المقاس الخطأ وأريد تبديله بمقاس أكبر,change_order,MSA
+SIM-094,change_order-sim-04,اخترت مقاس غلط وأبي أبدّله بمقاس أكبر شوي,change_order,Saudi Dialect
+SIM-095,change_order-sim-04,اخترت مقاس غلط وابي ابدله بمقاس اكبر شوي,change_order,Spelling Mistakes
+SIM-096,change_order-sim-04,اخترت size غلط وأبي أغيّره لمقاس أكبر,change_order,Arabic-English Code-switching
+SIM-125,get_refund-sim-02,وصلني منتج تالف وأرغب في استرجاع المبلغ المدفوع,get_refund,MSA
+SIM-126,get_refund-sim-02,المنتج وصلني خربان وأبي ترجعون لي فلوسي,get_refund,Saudi Dialect
+SIM-127,get_refund-sim-02,المنتج وصلني خربان وابي ترجعون لي فلوسي,get_refund,Spelling Mistakes
+SIM-128,get_refund-sim-02,المنتج وصل damaged وأبي full refund لفلوسي,get_refund,Arabic-English Code-switching
+SIM-153,get_refund-sim-09,أريد تحويل قيمة الطلب الملغي إلى حسابي البنكي,get_refund,MSA
+SIM-154,get_refund-sim-09,أبي تحولون لي فلوس الطلب الملغي لحسابي,get_refund,Saudi Dialect
+SIM-155,get_refund-sim-09,ابي تحولون لي فلوس الطلب الملغي لحسابي,get_refund,Spelling Mistakes
+SIM-156,get_refund-sim-09,أبي refund للطلب الملغي على حسابي البنكي,get_refund,Arabic-English Code-switching
+SIM-165,track_refund-sim-02,مضى أسبوع على الإرجاع ولم يصلني المبلغ بعد,track_refund,MSA
+SIM-166,track_refund-sim-02,صار لي أسبوع مرجّع الطلب وللحين ما وصلت الفلوس,track_refund,Saudi Dialect
+SIM-167,track_refund-sim-02,صار لي اسبوع مرجع الطلب وللحين ما وصلت الفلوس,track_refund,Spelling Mistakes
+SIM-168,track_refund-sim-02,مر أسبوع على الـ return وللحين ما وصلني الـ refund,track_refund,Arabic-English Code-switching
+SIM-185,track_refund-sim-07,لماذا لم يظهر المبلغ المسترجع في كشف حسابي؟,track_refund,MSA
+SIM-186,track_refund-sim-07,ليش فلوس الاسترجاع ما بينت بكشف حسابي للحين؟,track_refund,Saudi Dialect
+SIM-187,track_refund-sim-07,ليش فلوس الاسترجاع ما بينت بكشف حسابي للحين؟,track_refund,Spelling Mistakes
+SIM-188,track_refund-sim-07,ليش الـ refund ما ظهر في كشف حسابي للحين؟,track_refund,Arabic-English Code-switching
+SIM-201,payment_issue-sim-01,تظهر لي رسالة خطأ عند محاولة الدفع عبر مدى,payment_issue,MSA
+SIM-202,payment_issue-sim-01,كل ما أحاول أدفع بمدى يطلع لي خطأ وما يمشي,payment_issue,Saudi Dialect
+SIM-203,payment_issue-sim-01,كل ما احاول ادفع بمدى يطلع لي خطا وما يمشي,payment_issue,Spelling Mistakes
+SIM-204,payment_issue-sim-01,كل ما أدفع بمدى يطلع لي payment error,payment_issue,Arabic-English Code-switching
+SIM-237,payment_issue-sim-10,رمز الخصم لا يعمل عند الانتقال إلى صفحة الدفع,payment_issue,MSA
+SIM-238,payment_issue-sim-10,كود الخصم مو راضي يتفعّل بصفحة الدفع,payment_issue,Saudi Dialect
+SIM-239,payment_issue-sim-10,كود الخصم مو راضي يتفعل بصفحه الدفع,payment_issue,Spelling Mistakes
+SIM-240,payment_issue-sim-10,الـ promo code مو راضي يشتغل وقت الـ checkout,payment_issue,Arabic-English Code-switching
+SIM-245,complaint-sim-02,المنتج الذي استلمته غير مطابق للمواصفات في الموقع,complaint,MSA
+SIM-246,complaint-sim-02,الغرض اللي وصلني غير المكتوب بالموقع تماماً,complaint,Saudi Dialect
+SIM-247,complaint-sim-02,الغرض اللي وصلني غير المكتوب بالموقع تماما,complaint,Spelling Mistakes
+SIM-248,complaint-sim-02,المنتج اللي وصلني غير الـ description بالموقع,complaint,Arabic-English Code-switching
+SIM-253,complaint-sim-04,أشتكي من عدم تجاوب الدعم الفني مع رسائلي السابقة,complaint,MSA
+SIM-254,complaint-sim-04,لي أيام أراسلكم وما أحد يرد علي، وش هالإهمال؟,complaint,Saudi Dialect
+SIM-255,complaint-sim-04,لي ايام اراسلكم وما احد يرد علي وش هالاهمال,complaint,Spelling Mistakes
+SIM-256,complaint-sim-04,لي أيام أرسل للـ support وما فيه أي رد!,complaint,Arabic-English Code-switching
+SIM-293,contact_human_agent-sim-04,أحتاج إلى التحدث مع مشرف لحل مشكلتي بشكل عاجل,contact_human_agent,MSA
+SIM-294,contact_human_agent-sim-04,أبي أكلم مشرف أو مسؤول يحل لي مشكلتي بسرعة,contact_human_agent,Saudi Dialect
+SIM-295,contact_human_agent-sim-04,ابي اكلم مشرف او مسؤول يحل لي مشكلتي بسرعه,contact_human_agent,Spelling Mistakes
+SIM-296,contact_human_agent-sim-04,أبي أتواصل مع supervisor يحل مشكلتي بسرعة,contact_human_agent,Arabic-English Code-switching
+SIM-313,contact_human_agent-sim-09,لدي استفسار خاص ويحتاج متابعة من موظف دعم,contact_human_agent,MSA
+SIM-314,contact_human_agent-sim-09,عندي موضوع خاص ويحتاج موظف دعم يتابعه معي,contact_human_agent,Saudi Dialect
+SIM-315,contact_human_agent-sim-09,عندي موضوع خاص ويحتاج موظف دعم يتابعه معي,contact_human_agent,Spelling Mistakes
+SIM-316,contact_human_agent-sim-09,عندي حالة خاصة وتحتاج human agent يتابعها,contact_human_agent,Arabic-English Code-switching

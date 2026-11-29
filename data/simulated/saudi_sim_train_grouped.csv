@@ -1,0 +1,257 @@
+id,base_request_id,text,intent,style
+SIM-009,track_order-sim-03,هل خرجت شحنتي مع مندوب التوصيل اليوم؟,track_order,MSA
+SIM-010,track_order-sim-03,شحنتي طلعت مع المندوب اليوم ولا باقي؟,track_order,Saudi Dialect
+SIM-011,track_order-sim-03,شحنتي طلعت مع المندوب اليوم ولا باقيي؟,track_order,Spelling Mistakes
+SIM-012,track_order-sim-03,شحنتي طلعت للتوصيل out for delivery اليوم؟,track_order,Arabic-English Code-switching
+SIM-013,track_order-sim-04,أود تتبع حالة الطلبية رقم 4589 عبر شركة الشحن,track_order,MSA
+SIM-014,track_order-sim-04,ودي أتتبع طلبيتي رقم 4589 مع شركة الشحن,track_order,Saudi Dialect
+SIM-015,track_order-sim-04,ودي اتتبع طلبيتي رقم 4589 مع شركه الشحن,track_order,Spelling Mistakes
+SIM-016,track_order-sim-04,ودي أسوي track لطلبيتي رقم 4589 بالشحن,track_order,Arabic-English Code-switching
+SIM-017,track_order-sim-05,لماذا تأخر وصول طلبي عن الموعد المحدد؟,track_order,MSA
+SIM-018,track_order-sim-05,ليش طلبي تأخر عن الموعد اللي قلتوا لي؟,track_order,Saudi Dialect
+SIM-019,track_order-sim-05,ليش طلبي تاخر عن الموعد اللي قلتو لي؟,track_order,Spelling Mistakes
+SIM-020,track_order-sim-05,ليش الـ delivery تأخر عن الموعد المحدد؟,track_order,Arabic-English Code-switching
+SIM-021,track_order-sim-06,هل تم تسليم الطرد إلى المستودع في مدينتي؟,track_order,MSA
+SIM-022,track_order-sim-06,الطرد وصل فرع مدينتي ولا لسا بالطريق؟,track_order,Saudi Dialect
+SIM-023,track_order-sim-06,الطرد وصل فرع مدينتي ولا لسا بالطريق؟,track_order,Spelling Mistakes
+SIM-024,track_order-sim-06,الـ package وصل لمستودع مدينتي ولا باقي؟,track_order,Arabic-English Code-switching
+SIM-025,track_order-sim-07,أحتاج رابط التتبع المباشر لشحنتي الأخيرة,track_order,MSA
+SIM-026,track_order-sim-07,أبي رابط التتبع حق شحنتي الأخيرة,track_order,Saudi Dialect
+SIM-027,track_order-sim-07,ابي رابط التتبع حق شحنتي الاخيره,track_order,Spelling Mistakes
+SIM-028,track_order-sim-07,أبي الـ tracking link حق آخر شحنة لي,track_order,Arabic-English Code-switching
+SIM-029,track_order-sim-08,هل لا يزال طلبي قيد التجهيز في المتجر؟,track_order,MSA
+SIM-030,track_order-sim-08,طلبي لسا يتجهز عندكم ولا خلصتوه؟,track_order,Saudi Dialect
+SIM-031,track_order-sim-08,طلبي لسا يتجهز عندكم ولا خلصتوه؟,track_order,Spelling Mistakes
+SIM-032,track_order-sim-08,طلبي باقي processing عندكم ولا خلص؟,track_order,Arabic-English Code-switching
+SIM-033,track_order-sim-09,أريد التأكد من موعد تسليم الشحنة غداً,track_order,MSA
+SIM-034,track_order-sim-09,أبي أتأكد إذا الشحنة بتوصلني بكرة أكيد,track_order,Saudi Dialect
+SIM-035,track_order-sim-09,ابي اتاكد اذا الشحنه بتوصلني بكره اكيد,track_order,Spelling Mistakes
+SIM-036,track_order-sim-09,أبي أتأكد إن الـ shipment بتوصلني بكرة,track_order,Arabic-English Code-switching
+SIM-037,track_order-sim-10,أين توقفت حركة الشحنة منذ يوم أمس؟,track_order,MSA
+SIM-038,track_order-sim-10,الشحنة واقفة من أمس وما تحركت، وينها الحين؟,track_order,Saudi Dialect
+SIM-039,track_order-sim-10,الشحنه واقفه من امس وما تحركت وينها الحين,track_order,Spelling Mistakes
+SIM-040,track_order-sim-10,الـ tracking واقف من أمس، وين الشحنة الحين؟,track_order,Arabic-English Code-switching
+SIM-041,cancel_order-sim-01,أرغب في إيقاف طلبي الحالي وعدم إرساله,cancel_order,MSA
+SIM-042,cancel_order-sim-01,أبي أوقف طلبي هذا وما أبيه ينرسل لي,cancel_order,Saudi Dialect
+SIM-043,cancel_order-sim-01,ابي اوقف طلبي هذا وما ابيه ينرسل لي,cancel_order,Spelling Mistakes
+SIM-044,cancel_order-sim-01,أبي أسوي stop للـ order هذا وما ينرسل,cancel_order,Arabic-English Code-switching
+SIM-045,cancel_order-sim-02,هل بإمكاني حذف الطلب الذي أتممته قبل قليل؟,cancel_order,MSA
+SIM-046,cancel_order-sim-02,يمديني أحذف الطلب اللي توي مسويه؟,cancel_order,Saudi Dialect
+SIM-047,cancel_order-sim-02,يمديني احذف الطلب اللي توي مسويه؟,cancel_order,Spelling Mistakes
+SIM-048,cancel_order-sim-02,يمديني أسوي delete للـ order اللي توي طلبته؟,cancel_order,Arabic-English Code-switching
+SIM-049,cancel_order-sim-03,قررت التراجع عن الشراء وأريد إلغاء الفاتورة,cancel_order,MSA
+SIM-050,cancel_order-sim-03,هونت ما أبي أشتري، ألغوا لي الطلب لاهنتم,cancel_order,Saudi Dialect
+SIM-051,cancel_order-sim-03,هونت ما ابي اشتري الغو لي الطلب لاهنتم,cancel_order,Spelling Mistakes
+SIM-052,cancel_order-sim-03,هونت ما أبي أكمل، سووا cancel للطلب,cancel_order,Arabic-English Code-switching
+SIM-061,cancel_order-sim-06,ما هي خطوات إلغاء الطلبية قبل خروجها للتوصيل؟,cancel_order,MSA
+SIM-062,cancel_order-sim-06,وش طريقة إلغاء الطلبية قبل لا تطلع للتوصيل؟,cancel_order,Saudi Dialect
+SIM-063,cancel_order-sim-06,وش طريقه الغاء الطلبيه قبل لا تطلع للتوصيل,cancel_order,Spelling Mistakes
+SIM-064,cancel_order-sim-06,كيف أسوي cancel للطلبية قبل الـ dispatch؟,cancel_order,Arabic-English Code-switching
+SIM-065,cancel_order-sim-07,أود إلغاء حجز المنتج لعدم حاجتي إليه الآن,cancel_order,MSA
+SIM-066,cancel_order-sim-07,خلاص ما عاد أحتاج المنتج، ألغوا طلبي,cancel_order,Saudi Dialect
+SIM-067,cancel_order-sim-07,خلاص ما عاد احتاج المنتج الغو طلبي,cancel_order,Spelling Mistakes
+SIM-068,cancel_order-sim-07,ما عاد أحتاج المنتج، سووا cancel للطلب,cancel_order,Arabic-English Code-switching
+SIM-069,cancel_order-sim-08,هل ما زال متاحاً إلغاء الطلب رقم 9021؟,cancel_order,MSA
+SIM-070,cancel_order-sim-08,لسا أقدر ألغي الطلب رقم 9021 ولا فات الأوان؟,cancel_order,Saudi Dialect
+SIM-071,cancel_order-sim-08,لسا اقدر الغي الطلب رقم 9021 ولا فات الاوان,cancel_order,Spelling Mistakes
+SIM-072,cancel_order-sim-08,باقي أقدر أسوي cancel للطلب 9021؟,cancel_order,Arabic-English Code-switching
+SIM-073,cancel_order-sim-09,أطلب منكم إلغاء الشحنة لأنني سأسافر غداً,cancel_order,MSA
+SIM-074,cancel_order-sim-09,ألغوا الشحنة الله يعافيكم لأني مسافر بكرة,cancel_order,Saudi Dialect
+SIM-075,cancel_order-sim-09,الغو الشحنه الله يعافيكم لاني مسافر بكره,cancel_order,Spelling Mistakes
+SIM-076,cancel_order-sim-09,سووا cancel للـ shipment لأني مسافر بكرة,cancel_order,Arabic-English Code-switching
+SIM-077,cancel_order-sim-10,أريد إلغاء الطلب المعروض في حسابي الآن,cancel_order,MSA
+SIM-078,cancel_order-sim-10,أبي ألغي الطلب اللي طالع بحسابي الحين,cancel_order,Saudi Dialect
+SIM-079,cancel_order-sim-10,ابي الغي الطلب اللي طالع بحسابي الحين,cancel_order,Spelling Mistakes
+SIM-080,cancel_order-sim-10,أبي أسوي cancel للـ order الموجود بحسابي,cancel_order,Arabic-English Code-switching
+SIM-081,change_order-sim-01,أرغب في تحديث عنوان التوصيل المسجل في طلبي,change_order,MSA
+SIM-082,change_order-sim-01,أبي أغيّر عنوان التوصيل اللي حطيته بالطلب,change_order,Saudi Dialect
+SIM-083,change_order-sim-01,ابي اغير عنوان التوصيل اللي حطيته بالطلب,change_order,Spelling Mistakes
+SIM-084,change_order-sim-01,أبي أغيّر الـ delivery address في طلبي,change_order,Arabic-English Code-switching
+SIM-085,change_order-sim-02,هل يمكنني إضافة قطعة أخرى إلى نفس الطلب الحالي؟,change_order,MSA
+SIM-086,change_order-sim-02,أقدر أزيد قطعة ثانية على نفس طلبي هذا؟,change_order,Saudi Dialect
+SIM-087,change_order-sim-02,اقدر ازيد قطعه ثانيه على نفس طلبي هذا؟,change_order,Spelling Mistakes
+SIM-088,change_order-sim-02,أقدر أسوي add لمنتج ثاني على نفس الـ order؟,change_order,Arabic-English Code-switching
+SIM-097,change_order-sim-05,هل يسمح النظام بتغيير رقم الجوال المستلم للشحنة؟,change_order,MSA
+SIM-098,change_order-sim-05,يمديني أغيّر رقم الجوال اللي بيستلم الشحنة؟,change_order,Saudi Dialect
+SIM-099,change_order-sim-05,يمديني اغير رقم الجوال اللي بيستلم الشحنه؟,change_order,Spelling Mistakes
+SIM-100,change_order-sim-05,يمديني أسوي update لرقم الجوال بالـ order؟,change_order,Arabic-English Code-switching
+SIM-101,change_order-sim-06,أريد استبدال الصنف الموجود في طلبي بصنف آخر,change_order,MSA
+SIM-102,change_order-sim-06,أبي أبدّل الغرض اللي بطلبي بغرض ثاني,change_order,Saudi Dialect
+SIM-103,change_order-sim-06,ابي ابدل الغرض اللي بطلبي بغرض ثاني,change_order,Spelling Mistakes
+SIM-104,change_order-sim-06,أبي أبدّل الـ item اللي بطلبي بواحد ثاني,change_order,Arabic-English Code-switching
+SIM-105,change_order-sim-07,كيف أعدل تفاصيل الطلب قبل أن يتم اعتماده؟,change_order,MSA
+SIM-106,change_order-sim-07,كيف أعدّل بيانات طلبي قبل لا يتأكد عندكم؟,change_order,Saudi Dialect
+SIM-107,change_order-sim-07,كيف اعدل بيانات طلبي قبل لا يتاكد عندكم؟,change_order,Spelling Mistakes
+SIM-108,change_order-sim-07,كيف أسوي edit لتفاصيل الـ order قبل التأكيد؟,change_order,Arabic-English Code-switching
+SIM-109,change_order-sim-08,أرغب في تغيير طريقة التوصيل إلى الاستلام من الفرع,change_order,MSA
+SIM-110,change_order-sim-08,أبي أغيّر التوصيل وأخليه استلام من الفرع,change_order,Saudi Dialect
+SIM-111,change_order-sim-08,ابي اغير التوصيل واخليه استلام من الفرع,change_order,Spelling Mistakes
+SIM-112,change_order-sim-08,أبي أغيّر الـ shipping method لاستلام من الفرع,change_order,Arabic-English Code-switching
+SIM-113,change_order-sim-09,هل يمكن حذف عنصر واحد فقط من داخل الطلب؟,change_order,MSA
+SIM-114,change_order-sim-09,أقدر أشيل غرض واحد بس من الطلب وأخلي الباقي؟,change_order,Saudi Dialect
+SIM-115,change_order-sim-09,اقدر اشيل غرض واحد بس من الطلب واخلي الباقي؟,change_order,Spelling Mistakes
+SIM-116,change_order-sim-09,أقدر أسوي remove لـ item واحد بس من الطلب؟,change_order,Arabic-English Code-switching
+SIM-117,change_order-sim-10,أحتاج لتعديل ملاحظات التوصيل المرفقة مع الطلب,change_order,MSA
+SIM-118,change_order-sim-10,أبي أعدّل الملاحظات اللي كتبتها للمندوب بالطلب,change_order,Saudi Dialect
+SIM-119,change_order-sim-10,ابي اعدل الملاحظات اللي كتبتها للمندوب بالطلب,change_order,Spelling Mistakes
+SIM-120,change_order-sim-10,أبي أعدّل الـ delivery notes في طلبي,change_order,Arabic-English Code-switching
+SIM-121,get_refund-sim-01,أود استعادة قيمة المنتج الذي قمت بإرجاعه,get_refund,MSA
+SIM-122,get_refund-sim-01,أبي أسترد قيمة الغرض اللي رجعته لكم,get_refund,Saudi Dialect
+SIM-123,get_refund-sim-01,ابي استرد قيمة الغرض اللي رجعته لكم,get_refund,Spelling Mistakes
+SIM-124,get_refund-sim-01,أبي refund لقيمة المنتج اللي رجعته,get_refund,Arabic-English Code-switching
+SIM-129,get_refund-sim-03,كيف يمكنني رفع طلب لاسترداد أموالي بعد الإلغاء؟,get_refund,MSA
+SIM-130,get_refund-sim-03,كيف أرفع طلب ترجيع فلوس بعد ما لغيت الطلب؟,get_refund,Saudi Dialect
+SIM-131,get_refund-sim-03,كيف ارفع طلب ترجيع فلوس بعد ما لغيت الطلب؟,get_refund,Spelling Mistakes
+SIM-132,get_refund-sim-03,كيف أرفع refund request بعد ما سويت cancel؟,get_refund,Arabic-English Code-switching
+SIM-133,get_refund-sim-04,أرغب في استرجاع المبلغ إلى بطاقتي البنكية,get_refund,MSA
+SIM-134,get_refund-sim-04,أبي فلوسي ترجع على نفس بطاقتي البنكية,get_refund,Saudi Dialect
+SIM-135,get_refund-sim-04,ابي فلوسي ترجع على نفس بطاقتي البنكيه,get_refund,Spelling Mistakes
+SIM-136,get_refund-sim-04,أبي الـ refund ينزل على نفس بطاقتي البنكية,get_refund,Arabic-English Code-switching
+SIM-137,get_refund-sim-05,لم يعجبني المنتج وأريد إرجاعه واستلام قيمته,get_refund,MSA
+SIM-138,get_refund-sim-05,المنتج ما عجبني وأبي أرجّعه وآخذ فلوسي,get_refund,Saudi Dialect
+SIM-139,get_refund-sim-05,المنتج ما عجبني وابي ارجعه واخذ فلوسي,get_refund,Spelling Mistakes
+SIM-140,get_refund-sim-05,المنتج ما ناسبني وأبي return مع refund,get_refund,Arabic-English Code-switching
+SIM-141,get_refund-sim-06,أطالب باسترداد قيمة الشحن لأن الطلب وصل متأخراً,get_refund,MSA
+SIM-142,get_refund-sim-06,أبي ترجعون لي رسوم الشحن لأن الطلب تأخر مرة,get_refund,Saudi Dialect
+SIM-143,get_refund-sim-06,ابي ترجعون لي رسوم الشحن لان الطلب تاخر مره,get_refund,Spelling Mistakes
+SIM-144,get_refund-sim-06,أبي refund لرسوم الـ shipping لأن الطلب تأخر,get_refund,Arabic-English Code-switching
+SIM-145,get_refund-sim-07,ما هي شروط الحصول على استرداد مالي كامل؟,get_refund,MSA
+SIM-146,get_refund-sim-07,وش شروطكم عشان أسترجع كامل المبلغ؟,get_refund,Saudi Dialect
+SIM-147,get_refund-sim-07,وش شروطكم عشان استرجع كامل المبلغ؟,get_refund,Spelling Mistakes
+SIM-148,get_refund-sim-07,وش شروطكم عشان آخذ full refund؟,get_refund,Arabic-English Code-switching
+SIM-149,get_refund-sim-08,تم إرسال منتج مختلف عن طلبي وأريد استرجاع المال,get_refund,MSA
+SIM-150,get_refund-sim-08,أرسلتوا لي شي غير اللي طلبته وأبي فلوسي,get_refund,Saudi Dialect
+SIM-151,get_refund-sim-08,ارسلتو لي شي غير اللي طلبته وابي فلوسي,get_refund,Spelling Mistakes
+SIM-152,get_refund-sim-08,وصلني wrong item وأبي refund للمبلغ,get_refund,Arabic-English Code-switching
+SIM-157,get_refund-sim-10,هل أستطيع استرداد المبلغ نقداً بدلاً من رصيد المحفظة؟,get_refund,MSA
+SIM-158,get_refund-sim-10,أقدر آخذ فلوسي كاش بحسابي بدل رصيد بالمحفظة؟,get_refund,Saudi Dialect
+SIM-159,get_refund-sim-10,اقدر اخذ فلوسي كاش بحسابي بدل رصيد بالمحفظه؟,get_refund,Spelling Mistakes
+SIM-160,get_refund-sim-10,أقدر آخذ cash refund بدل رصيد بالـ wallet؟,get_refund,Arabic-English Code-switching
+SIM-161,track_refund-sim-01,أريد الاستفسار عن موعد إيداع المبلغ المسترد,track_refund,MSA
+SIM-162,track_refund-sim-01,أبي أعرف متى ينزل المبلغ المسترجع بحسابي؟,track_refund,Saudi Dialect
+SIM-163,track_refund-sim-01,ابي اعرف متى ينزل المبلغ المسترجع بحسابي؟,track_refund,Spelling Mistakes
+SIM-164,track_refund-sim-01,أبي أعرف متى يصير deposit للـ refund بحسابي؟,track_refund,Arabic-English Code-switching
+SIM-169,track_refund-sim-03,هل تمت الموافقة على طلب استرداد الأموال الخاص بي؟,track_refund,MSA
+SIM-170,track_refund-sim-03,وافقتوا على طلب ترجيع فلوسي ولا باقي تحت المراجعة؟,track_refund,Saudi Dialect
+SIM-171,track_refund-sim-03,وافقتو على طلب ترجيع فلوسي ولا باقي تحت المراجعه,track_refund,Spelling Mistakes
+SIM-172,track_refund-sim-03,صار approve لـ refund request تبعي ولا باقي؟,track_refund,Arabic-English Code-switching
+SIM-173,track_refund-sim-04,أين وصلت إجراءات تحويل المبلغ المسترجع؟,track_refund,MSA
+SIM-174,track_refund-sim-04,وين وصلت معاملة ترجيع فلوسي عندكم؟,track_refund,Saudi Dialect
+SIM-175,track_refund-sim-04,وين وصلت معامله ترجيع فلوسي عندكم؟,track_refund,Spelling Mistakes
+SIM-176,track_refund-sim-04,وين وصل الـ refund process حقي عندكم؟,track_refund,Arabic-English Code-switching
+SIM-177,track_refund-sim-05,كم يستغرق تحويل المبلغ المسترد بعد قبول الإرجاع؟,track_refund,MSA
+SIM-178,track_refund-sim-05,كم يوم ياخذ تحويل الفلوس بعد ما تقبلون الإرجاع؟,track_refund,Saudi Dialect
+SIM-179,track_refund-sim-05,كم يوم ياخذ تحويل الفلوس بعد ما تقبلون الارجاع؟,track_refund,Spelling Mistakes
+SIM-180,track_refund-sim-05,كم يوم ياخذ الـ refund transfer بعد قبول الإرجاع؟,track_refund,Arabic-English Code-switching
+SIM-181,track_refund-sim-06,أود التحقق من حالة التحويل البنكي للمبلغ المسترد,track_refund,MSA
+SIM-182,track_refund-sim-06,أبي أشيك على حالة حوالة الاسترجاع لحسابي,track_refund,Saudi Dialect
+SIM-183,track_refund-sim-06,ابي اشيك على حاله حواله الاسترجاع لحسابي,track_refund,Spelling Mistakes
+SIM-184,track_refund-sim-06,أبي أشيك على status حوالة الـ refund,track_refund,Arabic-English Code-switching
+SIM-189,track_refund-sim-08,هل تم إرسال الحوالة المالية الخاصة بطلبي الملغي؟,track_refund,MSA
+SIM-190,track_refund-sim-08,حولتوا لي فلوس الطلب اللي لغيته ولا لسا؟,track_refund,Saudi Dialect
+SIM-191,track_refund-sim-08,حولتو لي فلوس الطلب اللي لغيته ولا لسا؟,track_refund,Spelling Mistakes
+SIM-192,track_refund-sim-08,تم تحويل الـ refund للطلب الملغي ولا باقي؟,track_refund,Arabic-English Code-switching
+SIM-193,track_refund-sim-09,أحتاج رقم مرجع عملية الاسترداد لمتابعتها مع البنك,track_refund,MSA
+SIM-194,track_refund-sim-09,أبي الرقم المرجعي لعملية الاسترجاع عشان أراجع البنك,track_refund,Saudi Dialect
+SIM-195,track_refund-sim-09,ابي الرقم المرجعي لعمليه الاسترجاع عشان اراجع البنك,track_refund,Spelling Mistakes
+SIM-196,track_refund-sim-09,أبي الـ reference number حق الـ refund للبنك,track_refund,Arabic-English Code-switching
+SIM-197,track_refund-sim-10,ما آخر تحديث بخصوص استعادة قيمة الطلبية؟,track_refund,MSA
+SIM-198,track_refund-sim-10,وش صار جديد بخصوص ترجيع قيمة طلبيتي؟,track_refund,Saudi Dialect
+SIM-199,track_refund-sim-10,وش صار جديد بخصوص ترجيع قيمه طلبيتي؟,track_refund,Spelling Mistakes
+SIM-200,track_refund-sim-10,وش آخر update على الـ refund لطلبيتي؟,track_refund,Arabic-English Code-switching
+SIM-205,payment_issue-sim-02,تم سحب المبلغ مرتين من بطاقتي لنفس الطلب,payment_issue,MSA
+SIM-206,payment_issue-sim-02,سحبتوا من بطاقتي مرتين على نفس الطلب!,payment_issue,Saudi Dialect
+SIM-207,payment_issue-sim-02,سحبتو من بطاقتي مرتين على نفس الطلب!,payment_issue,Spelling Mistakes
+SIM-208,payment_issue-sim-02,صار double charge على بطاقتي لنفس الـ order!,payment_issue,Arabic-English Code-switching
+SIM-209,payment_issue-sim-03,بوابة الدفع الإلكتروني لا تستجيب عند إتمام الشراء,payment_issue,MSA
+SIM-210,payment_issue-sim-03,صفحة الدفع معلّقة وما تكمل معي عملية الشراء,payment_issue,Saudi Dialect
+SIM-211,payment_issue-sim-03,صفحه الدفع معلقه وما تكمل معي عمليه الشراء,payment_issue,Spelling Mistakes
+SIM-212,payment_issue-sim-03,الـ payment gateway معلّق وما يكمل الدفع,payment_issue,Arabic-English Code-switching
+SIM-213,payment_issue-sim-04,أواجه مشكلة في تفعيل الدفع بواسطة Apple Pay,payment_issue,MSA
+SIM-214,payment_issue-sim-04,أبل باي مو راضي يشتغل معي وقت الدفع,payment_issue,Saudi Dialect
+SIM-215,payment_issue-sim-04,ابل باي مو راضي يشتغل معي وقت الدفع,payment_issue,Spelling Mistakes
+SIM-216,payment_issue-sim-04,Apple Pay مو راضي يضبط معي وقت الـ checkout,payment_issue,Arabic-English Code-switching
+SIM-217,payment_issue-sim-05,لماذا تم رفض عملية السداد رغم توفر الرصيد؟,payment_issue,MSA
+SIM-218,payment_issue-sim-05,ليش ترفضون الدفع مع إن البطاقة فيها رصيد كافي؟,payment_issue,Saudi Dialect
+SIM-219,payment_issue-sim-05,ليش ترفضون الدفع مع ان البطاقه فيها رصيد كافي؟,payment_issue,Spelling Mistakes
+SIM-220,payment_issue-sim-05,ليش صار payment declined رغم إن الرصيد يكفي؟,payment_issue,Arabic-English Code-switching
+SIM-221,payment_issue-sim-06,لم يصلني رمز التحقق لإكمال عملية الدفع البنكي,payment_issue,MSA
+SIM-222,payment_issue-sim-06,ما يجيني كود التحقق حق البنك عشان أكمل الدفع,payment_issue,Saudi Dialect
+SIM-223,payment_issue-sim-06,ما يجيني كود التحقق حق البنك عشان اكمل الدفع,payment_issue,Spelling Mistakes
+SIM-224,payment_issue-sim-06,ما يوصلني الـ OTP عشان أكمل الـ payment,payment_issue,Arabic-English Code-switching
+SIM-225,payment_issue-sim-07,المبلغ المخصوم أعلى من قيمة الفاتورة المعروضة,payment_issue,MSA
+SIM-226,payment_issue-sim-07,خصمتوا مني مبلغ أكثر من المكتوب بالفاتورة,payment_issue,Saudi Dialect
+SIM-227,payment_issue-sim-07,خصمتو مني مبلغ اكثر من المكتوب بالفاتوره,payment_issue,Spelling Mistakes
+SIM-228,payment_issue-sim-07,المبلغ المخصوم أكثر من المجموع في الـ invoice,payment_issue,Arabic-English Code-switching
+SIM-229,payment_issue-sim-08,تعطلت الصفحة أثناء السداد ولا أعلم هل تم الدفع,payment_issue,MSA
+SIM-230,payment_issue-sim-08,علّق الموقع وأنا أدفع وما أدري انخصم ولا لا,payment_issue,Saudi Dialect
+SIM-231,payment_issue-sim-08,علق الموقع وانا ادفع وما ادري انخصم ولا لا,payment_issue,Spelling Mistakes
+SIM-232,payment_issue-sim-08,علّق الموقع وقت الـ payment وما أدري تم الدفع ولا لا,payment_issue,Arabic-English Code-switching
+SIM-233,payment_issue-sim-09,أريد الدفع عند الاستلام لكن الخيار غير مفعل لدي,payment_issue,MSA
+SIM-234,payment_issue-sim-09,أبي أختار الدفع عند الاستلام بس مو طالع لي,payment_issue,Saudi Dialect
+SIM-235,payment_issue-sim-09,ابي اختار الدفع عند الاستلام بس مو طالع لي,payment_issue,Spelling Mistakes
+SIM-236,payment_issue-sim-09,خيار cash on delivery مو ظاهر لي بالـ payment,payment_issue,Arabic-English Code-switching
+SIM-241,complaint-sim-01,أود تسجيل اعتراض رسمي بسبب تأخر الشحنة أسبوعين,complaint,MSA
+SIM-242,complaint-sim-01,أبي أرفع شكوى رسمية لأن شحنتي متأخرة أسبوعين,complaint,Saudi Dialect
+SIM-243,complaint-sim-01,ابي ارفع شكوى رسميه لان شحنتي متاخره اسبوعين,complaint,Spelling Mistakes
+SIM-244,complaint-sim-01,أبي أرفع formal complaint لأن شحنتي متأخرة أسبوعين,complaint,Arabic-English Code-switching
+SIM-249,complaint-sim-03,تغليف الطرد كان سيئاً جداً مما أدى لتلف المحتوى,complaint,MSA
+SIM-250,complaint-sim-03,الكرتون وصل مقطع وتغليفكم سيئ وخرب الغرض,complaint,Saudi Dialect
+SIM-251,complaint-sim-03,الكرتون وصل مقطع وتغليفكم سيي وخرب الغرض,complaint,Spelling Mistakes
+SIM-252,complaint-sim-03,الـ packaging كان سيئ جداً وخرب المنتج,complaint,Arabic-English Code-switching
+SIM-257,complaint-sim-05,مندوب التوصيل لم يحضر إلى الموقع وكتب أنني لم أرد,complaint,MSA
+SIM-258,complaint-sim-05,المندوب ما جا أصلاً وحط بالحالة إني ما أرد!,complaint,Saudi Dialect
+SIM-259,complaint-sim-05,المندوب ما جا اصلا وحط بالحاله اني ما ارد!,complaint,Spelling Mistakes
+SIM-260,complaint-sim-05,الـ courier ما وصلني وكتب إني ما أرد على الجوال!,complaint,Arabic-English Code-switching
+SIM-261,complaint-sim-06,تجربتي مع متجركم كانت مخيبة للآمال بسبب الأخطاء المتكررة,complaint,MSA
+SIM-262,complaint-sim-06,تجربتي معكم سيئة صراحة من كثر اللخبطة بالطلبات,complaint,Saudi Dialect
+SIM-263,complaint-sim-06,تجربتي معكم سيئه صراحه من كثر اللخبطه بالطلبات,complaint,Spelling Mistakes
+SIM-264,complaint-sim-06,تجربتي معكم سيئة بسبب كثرة الأخطاء بالـ orders,complaint,Arabic-English Code-switching
+SIM-265,complaint-sim-07,أرفض طريقة التعامل غير اللائقة التي واجهتها اليوم,complaint,MSA
+SIM-266,complaint-sim-07,أسلوب الموظف معي اليوم كان سيئ وما ينقبل أبد,complaint,Saudi Dialect
+SIM-267,complaint-sim-07,اسلوب الموظف معي اليوم كان سيي وما ينقبل ابد,complaint,Spelling Mistakes
+SIM-268,complaint-sim-07,أسلوب الـ agent معي اليوم كان غير مقبول أبد,complaint,Arabic-English Code-switching
+SIM-269,complaint-sim-08,وصلني الطلب ناقصاً ولم يتم إرسال جميع القطع,complaint,MSA
+SIM-270,complaint-sim-08,الطلب وصلني ناقص وفيه أغراض ما حطيتوها بالكرتون,complaint,Saudi Dialect
+SIM-271,complaint-sim-08,الطلب وصلني ناقص وفيه اغراض ما حطيتوها بالكرتون,complaint,Spelling Mistakes
+SIM-272,complaint-sim-08,الـ order وصلني ناقص وفيه items مو موجودة,complaint,Arabic-English Code-switching
+SIM-273,complaint-sim-09,أرغب في إيصال شكواي إلى إدارة خدمة العملاء,complaint,MSA
+SIM-274,complaint-sim-09,أبي شكوتي هذي توصل لإدارة خدمة العملاء عندكم,complaint,Saudi Dialect
+SIM-275,complaint-sim-09,ابي شكوتي هذي توصل لاداره خدمه العملاء عندكم,complaint,Spelling Mistakes
+SIM-276,complaint-sim-09,أبي هذي الـ complaint توصل لإدارة خدمة العملاء,complaint,Arabic-English Code-switching
+SIM-277,complaint-sim-10,خدمة التوصيل لديكم بطيئة للغاية وتحتاج إلى تحسين,complaint,MSA
+SIM-278,complaint-sim-10,توصيلكم بطيء مرة الصراحة ويحتاج تعديل,complaint,Saudi Dialect
+SIM-279,complaint-sim-10,توصيلكم بطي مره الصراحه ويحتاج تعديل,complaint,Spelling Mistakes
+SIM-280,complaint-sim-10,الـ delivery عندكم بطيء جداً ويحتاج تحسين,complaint,Arabic-English Code-switching
+SIM-281,contact_human_agent-sim-01,أريد التواصل المباشر مع أحد موظفي الدعم البشريين,contact_human_agent,MSA
+SIM-282,contact_human_agent-sim-01,أبي أتكلم مع موظف حقيقي مو رد آلي,contact_human_agent,Saudi Dialect
+SIM-283,contact_human_agent-sim-01,ابي اتكلم مع موظف حقيقي مو رد الي,contact_human_agent,Spelling Mistakes
+SIM-284,contact_human_agent-sim-01,أبي أتكلم مع real person مو بوت,contact_human_agent,Arabic-English Code-switching
+SIM-285,contact_human_agent-sim-02,الرد الآلي لم يفهم مشكلتي، أرجو تحويلي لموظف,contact_human_agent,MSA
+SIM-286,contact_human_agent-sim-02,البوت ما فهم علي، حولوني على موظف الله يسعدكم,contact_human_agent,Saudi Dialect
+SIM-287,contact_human_agent-sim-02,البوت ما فهم علي حولوني على موظف الله يسعدكم,contact_human_agent,Spelling Mistakes
+SIM-288,contact_human_agent-sim-02,الـ bot ما فهم مشكلتي، حولوني لـ human agent,contact_human_agent,Arabic-English Code-switching
+SIM-289,contact_human_agent-sim-03,هل يوجد ممثل خدمة عملاء متاح للمحادثة الآن؟,contact_human_agent,MSA
+SIM-290,contact_human_agent-sim-03,فيه أحد من خدمة العملاء موجود الحين أقدر أكلمه؟,contact_human_agent,Saudi Dialect
+SIM-291,contact_human_agent-sim-03,فيه احد من خدمه العملاء موجود الحين اقدر اكلمه؟,contact_human_agent,Spelling Mistakes
+SIM-292,contact_human_agent-sim-03,فيه customer support agent متاح الحين أقدر أكلمه؟,contact_human_agent,Arabic-English Code-switching
+SIM-297,contact_human_agent-sim-05,من فضلك اربطني بموظف خدمة العملاء فوراً,contact_human_agent,MSA
+SIM-298,contact_human_agent-sim-05,لو سمحت اشبكني مع موظف خدمة عملاء الحين,contact_human_agent,Saudi Dialect
+SIM-299,contact_human_agent-sim-05,لو سمحت اشبكني مع موظف خدمه عملاء الحين,contact_human_agent,Spelling Mistakes
+SIM-300,contact_human_agent-sim-05,لو سمحت اربطني مع customer service representative,contact_human_agent,Arabic-English Code-switching
+SIM-301,contact_human_agent-sim-06,أفضل شرح مشكلتي لموظف مختص عبر المحادثة,contact_human_agent,MSA
+SIM-302,contact_human_agent-sim-06,أفضّل أشرح موضوعي لموظف مختص يفهمني,contact_human_agent,Saudi Dialect
+SIM-303,contact_human_agent-sim-06,افضل اشرح موضوعي لموظف مختص يفهمني,contact_human_agent,Spelling Mistakes
+SIM-304,contact_human_agent-sim-06,أفضّل أشرح مشكلتي لـ specialist agent,contact_human_agent,Arabic-English Code-switching
+SIM-305,contact_human_agent-sim-07,كيف يمكنني الوصول إلى الدعم البشري في هذا التطبيق؟,contact_human_agent,MSA
+SIM-306,contact_human_agent-sim-07,كيف أقدر أوصل لموظف بشري أكلمه بالتطبيق؟,contact_human_agent,Saudi Dialect
+SIM-307,contact_human_agent-sim-07,كيف اقدر اوصل لموظف بشري اكلمه بالتطبيق؟,contact_human_agent,Spelling Mistakes
+SIM-308,contact_human_agent-sim-07,كيف أوصل لـ human support هنا بالتطبيق؟,contact_human_agent,Arabic-English Code-switching
+SIM-309,contact_human_agent-sim-08,أرجو إنهاء المحادثة الآلية وتحويلي إلى موظف,contact_human_agent,MSA
+SIM-310,contact_human_agent-sim-08,قفّل الرد الآلي وحوّلني على موظف لاهنت,contact_human_agent,Saudi Dialect
+SIM-311,contact_human_agent-sim-08,قفل الرد الالي وحولني على موظف لاهنت,contact_human_agent,Spelling Mistakes
+SIM-312,contact_human_agent-sim-08,وقف الـ automated chat وحوّلني لموظف,contact_human_agent,Arabic-English Code-switching
+SIM-317,contact_human_agent-sim-10,أريد رقم أو محادثة مباشرة مع فريق خدمة العملاء,contact_human_agent,MSA
+SIM-318,contact_human_agent-sim-10,أبي أتواصل مباشرة مع فريق خدمة العملاء عندكم,contact_human_agent,Saudi Dialect
+SIM-319,contact_human_agent-sim-10,ابي اتواصل مباشره مع فريق خدمه العملاء عندكم,contact_human_agent,Spelling Mistakes
+SIM-320,contact_human_agent-sim-10,أبي direct chat مع فريق الـ customer care,contact_human_agent,Arabic-English Code-switching

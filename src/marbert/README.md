@@ -94,3 +94,29 @@ agreed by the team, or a value chosen on validation data, then reported on the t
 
 **Why it helps.** A wrong intent sends the customer down the wrong path; a hand-off to a person is
 slower but safe. In the demo it also shows that the system knows when it is unsure.
+
+## Version 2: trained on the simulated Saudi data
+
+> **Status: code ready, not yet trained.** Run sections 10 to 14 of the Colab notebook.
+
+The team added simulated Saudi data (`data/simulated/`, 320 messages: 80 requests x 4 styles, no overlap
+with the Saudi test set). The files on main were split row by row, so all 47 requests in the validation file also had
+other styles in training, and 17 validation messages were identical to training messages after
+normalization. That makes the validation score too high and useless for choosing settings.
+
+Proposed fix, without changing the existing files: `split_simulated.py` re-splits the same 320 rows by
+`base_request_id` (2 whole requests per intent for validation, fixed seed) into
+`saudi_sim_train_grouped.csv` (256 rows) and `saudi_sim_val_grouped.csv` (64 rows).
+For a fair comparison, every model trained on the simulated data should use the same split.
+
+| | Version 1 | Version 2 |
+|---|---|---|
+| Config | `config.yaml` | `config_sim.yaml` |
+| Training data | `data/processed/train.csv` (translated MSA) | `saudi_sim_train_grouped.csv` (same data as the Task 3 baselines on main) |
+| Settings chosen on | `data/processed/validation.csv` | `saudi_sim_val_grouped.csv` |
+| Results | `results/marbert/` | `results/marbert_sim/` |
+| Model on Google Drive | `marbert-best` | `marbert-sim-best` |
+
+Note for the data owners: in 35 of the 80 requests, the "Spelling Mistakes" message differs from the
+"Saudi Dialect" one only by hamza or taa marbuta, which `normalize_ar()` removes, so for the models the
+two messages are the same. The Saudi test set has harder typos (joined words, missing or swapped letters).
