@@ -1,0 +1,31 @@
+# Task 4, version 2: MARBERTv2 trained on the simulated Saudi data.
+# Same model and search as config.yaml (version 1); only the data and the output folders change,
+# so the two versions can be compared on the same 480-message Saudi test set.
+#   python src/marbert/train.py --config src/marbert/config_sim.yaml
+
+model_name: UBC-NLP/MARBERTv2
+
+learning_rates: [2.0e-5, 3.0e-5, 5.0e-5]
+epochs: [3, 4]
+
+batch_size: 16
+max_length: 128
+weight_decay: 0.01
+warmup_ratio: 0.1
+max_grad_norm: 1.0
+seed: 42
+
+class_weights: false   # the simulated data is balanced (32 training rows per intent)
+
+selection_metric: macro_f1   # on the simulated VALIDATION split only. Never on the Saudi test set.
+
+paths:
+  # Same training data as the Task 3 baselines on main (simulated data only), but split by request
+  # (src/marbert/split_simulated.py) so no request appears in both train and validation.
+  # To also keep the MSA data, add data/processed/train.csv to this list.
+  train:
+    - data/simulated/saudi_sim_train_grouped.csv
+  validation:
+    - data/simulated/saudi_sim_val_grouped.csv
+  model_dir: models/marbert_sim/best   # not committed to Git; save it to Google Drive
+  results_dir: results/marbert_sim     # small files, committed

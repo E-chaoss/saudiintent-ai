@@ -12,21 +12,26 @@ from normalize import normalize_ar                  # noqa: E402  (shared by eve
 from labels import INTENTS, LABEL2ID                # noqa: E402
 
 
-def load_split(path):
-    """Read train.csv or validation.csv and return (texts, label_ids).
+def load_split(paths):
+    """Read one CSV file, or a list of them, and return (texts, label_ids).
 
+    A list is joined in order, e.g. [train.csv, simulated Saudi data] for the version-2 model.
     Every text goes through normalize_ar(), exactly like the other models and the demo.
     Stops with a clear error if a column or an intent is wrong, instead of training on bad data.
     """
-    df = pd.read_csv(ROOT / path)
-    missing = {"text", "intent"} - set(df.columns)
-    if missing:
-        raise ValueError(f"{path} is missing column(s): {sorted(missing)}")
-    unknown = sorted(set(df["intent"]) - set(INTENTS))
-    if unknown:
-        raise ValueError(f"{path} has intents that are not in src/labels.py: {unknown}")
-    texts = [normalize_ar(t) for t in df["text"]]
-    labels = [LABEL2ID[i] for i in df["intent"]]
+    if isinstance(paths, (str, Path)):
+        paths = [paths]
+    texts, labels = [], []
+    for path in paths:
+        df = pd.read_csv(ROOT / path)
+        missing = {"text", "intent"} - set(df.columns)
+        if missing:
+            raise ValueError(f"{path} is missing column(s): {sorted(missing)}")
+        unknown = sorted(set(df["intent"]) - set(INTENTS))
+        if unknown:
+            raise ValueError(f"{path} has intents that are not in src/labels.py: {unknown}")
+        texts += [normalize_ar(t) for t in df["text"]]
+        labels += [LABEL2ID[i] for i in df["intent"]]
     return texts, labels
 
 

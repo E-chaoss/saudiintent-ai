@@ -1,0 +1,47 @@
+{
+  "best": {
+    "learning_rate": 5e-05,
+    "epochs": 4,
+    "val_macro_f1": 0.9525676937441643,
+    "val_accuracy": 0.953125
+  },
+  "selected_by": "macro_f1 on the validation set",
+  "config": {
+    "model_name": "UBC-NLP/MARBERTv2",
+    "learning_rates": [
+      2e-05,
+      3e-05,
+      5e-05
+    ],
+    "epochs": [
+      3,
+      4
+    ],
+    "batch_size": 16,
+    "max_length": 128,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "seed": 42,
+    "class_weights": false,
+    "selection_metric": "macro_f1",
+    "paths": {
+      "train": [
+        "data/simulated/saudi_sim_train_grouped.csv"
+      ],
+      "validation": [
+        "data/simulated/saudi_sim_val_grouped.csv"
+      ],
+      "model_dir": "models/marbert_sim/best",
+      "results_dir": "results/marbert_sim"
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "gpu": "Tesla T4"
+  },
+  "finished_utc": "2026-11-29T16:43:08+00:00",
+  "minutes": 1.4
+}
