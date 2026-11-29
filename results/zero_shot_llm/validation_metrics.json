@@ -1,10 +1,10 @@
 {
   "model": "gpt-4o-mini",
   "split": "validation",
-  "val_file": "data/simulated/saudi_sim_val.csv",
+  "val_file": "data/simulated/saudi_sim_val_grouped.csv",
   "num_samples": 64,
   "invalid_predictions": 0,
-  "macro_f1": 0.9342,
+  "macro_f1": 0.9357,
   "per_class": {
     "track_order": {
       "precision": 1.0,
@@ -13,9 +13,9 @@
       "support": 8.0
     },
     "cancel_order": {
-      "precision": 0.8,
+      "precision": 0.7272727272727273,
       "recall": 1.0,
-      "f1-score": 0.8888888888888888,
+      "f1-score": 0.8421052631578947,
       "support": 8.0
     },
     "change_order": {
@@ -31,9 +31,9 @@
       "support": 8.0
     },
     "track_refund": {
-      "precision": 0.8888888888888888,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1-score": 0.9411764705882353,
+      "f1-score": 1.0,
       "support": 8.0
     },
     "payment_issue": {

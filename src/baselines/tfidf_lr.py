@@ -31,8 +31,11 @@ def build_pipeline(c_value: float, class_weight: str) -> Pipeline:
 
 
 def train_and_evaluate(c_value: float, class_weight: str) -> None:
-    train_df = pd.read_csv(REPO_ROOT / "data" / "simulated" / "saudi_sim_train.csv")
-    val_df = pd.read_csv(REPO_ROOT / "data" / "simulated" / "saudi_sim_val.csv")
+    train_rel = Path("data") / "simulated" / "saudi_sim_train_grouped.csv"
+    val_rel = Path("data") / "simulated" / "saudi_sim_val_grouped.csv"
+
+    train_df = pd.read_csv(REPO_ROOT / train_rel)
+    val_df = pd.read_csv(REPO_ROOT / val_rel)
 
     x_train = [normalize_ar(str(t)) for t in train_df["text"]]
     y_train = train_df["intent"]
@@ -56,8 +59,8 @@ def train_and_evaluate(c_value: float, class_weight: str) -> None:
 
     metrics = {
         "model": "tfidf_lr_char_wb_2_5",
-        "train_file": "data/simulated/saudi_sim_train.csv",
-        "val_file": "data/simulated/saudi_sim_val.csv",
+        "train_file": train_rel.as_posix(),
+        "val_file": val_rel.as_posix(),
         "C": c_value,
         "class_weight": None if class_weight == "none" else class_weight,
         "split": "validation",
