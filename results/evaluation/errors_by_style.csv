@@ -1,0 +1,13 @@
+model,style,samples,incorrect,error_rate
+TF-IDF + LR,MSA,120,19,0.15833333333333333
+TF-IDF + LR,Saudi Dialect,120,20,0.16666666666666666
+TF-IDF + LR,Spelling Mistakes,120,20,0.16666666666666666
+TF-IDF + LR,Arabic-English Code-switching,120,15,0.125
+MARBERTv2,MSA,120,6,0.05
+MARBERTv2,Saudi Dialect,120,5,0.041666666666666664
+MARBERTv2,Spelling Mistakes,120,6,0.05
+MARBERTv2,Arabic-English Code-switching,120,15,0.125
+GPT-4o mini,MSA,120,2,0.016666666666666666
+GPT-4o mini,Saudi Dialect,120,1,0.008333333333333333
+GPT-4o mini,Spelling Mistakes,120,3,0.025
+GPT-4o mini,Arabic-English Code-switching,120,6,0.05

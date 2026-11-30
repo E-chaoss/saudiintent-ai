@@ -1,0 +1,119 @@
+﻿model,id,base_request_id,style,text,intent,predicted_intent,confidence
+TF-IDF + LR,SA-001,track_order-01,MSA,أريد معرفة مكان طلبي الآن,track_order,cancel_order,0.2536
+TF-IDF + LR,SA-009,track_order-03,MSA,متى سيصل الطلب إلى منزلي؟,track_order,complaint,0.1912
+TF-IDF + LR,SA-010,track_order-03,Saudi Dialect,متى يوصل الطلب لبيتي؟,track_order,track_refund,0.3834
+TF-IDF + LR,SA-011,track_order-03,Spelling Mistakes,متىيوصل الطلب لبيتي؟,track_order,track_refund,0.3641
+TF-IDF + LR,SA-037,track_order-10,MSA,هل هناك تأخير في توصيل الطلب؟,track_order,change_order,0.4965
+TF-IDF + LR,SA-038,track_order-10,Saudi Dialect,فيه تأخير على توصيل طلبي؟,track_order,change_order,0.3229
+TF-IDF + LR,SA-039,track_order-10,Spelling Mistakes,فيه تاخير على توصيل طلبي؟,track_order,change_order,0.3229
+TF-IDF + LR,SA-040,track_order-10,Arabic-English Code-switching,فيه delay على الـ delivery؟,track_order,change_order,0.2359
+TF-IDF + LR,SA-045,track_order-12,MSA,متى سيصل الطلب الذي اشتريته أمس؟,track_order,cancel_order,0.3125
+TF-IDF + LR,SA-046,track_order-12,Saudi Dialect,الطلب اللي شريته أمس متى يوصل؟,track_order,cancel_order,0.2388
+TF-IDF + LR,SA-047,track_order-12,Spelling Mistakes,الطلب اللي شريته امس متى يوصل؟,track_order,cancel_order,0.2388
+TF-IDF + LR,SA-048,track_order-12,Arabic-English Code-switching,الـ order اللي طلبته أمس متى يوصل؟,track_order,cancel_order,0.2385
+TF-IDF + LR,SA-049,track_order-13,MSA,ما الحالة الحالية للطلب رقم 245؟,track_order,cancel_order,0.3889
+TF-IDF + LR,SA-050,track_order-13,Saudi Dialect,وش وضع الطلب رقم 245؟,track_order,cancel_order,0.4193
+TF-IDF + LR,SA-051,track_order-13,Spelling Mistakes,وشوضع الطلب رقم 245؟,track_order,cancel_order,0.4414
+TF-IDF + LR,SA-052,track_order-13,Arabic-English Code-switching,وش order status لطلب 245؟,track_order,cancel_order,0.2809
+TF-IDF + LR,SA-057,track_order-15,MSA,أريد معرفة الوقت المتوقع لوصول الطلب,track_order,cancel_order,0.1724
+TF-IDF + LR,SA-058,track_order-15,Saudi Dialect,متى تقريبًا يوصل طلبي؟,track_order,track_refund,0.2741
+TF-IDF + LR,SA-060,track_order-15,Arabic-English Code-switching,أبي أعرف estimated delivery لطلبي,track_order,change_order,0.3404
+TF-IDF + LR,SA-082,cancel_order-06,Saudi Dialect,وقفوا طلبي ولا ترسلونه,cancel_order,track_order,0.3434
+TF-IDF + LR,SA-083,cancel_order-06,Spelling Mistakes,وقفواطلبي ولا ترسلونه,cancel_order,track_order,0.2629
+TF-IDF + LR,SA-084,cancel_order-06,Arabic-English Code-switching,وقفوا الـ order ولا تسوون shipping,cancel_order,track_order,0.216
+TF-IDF + LR,SA-129,change_order-03,MSA,أريد زيادة كمية أحد المنتجات في الطلب,change_order,cancel_order,0.2887
+TF-IDF + LR,SA-140,change_order-05,Arabic-English Code-switching,أبي remove item بدون cancel order,change_order,cancel_order,0.3658
+TF-IDF + LR,SA-145,change_order-07,MSA,أريد تغيير موعد تسليم طلبي,change_order,track_order,0.4338
+TF-IDF + LR,SA-160,change_order-10,Arabic-English Code-switching,أبي change recipient name,change_order,contact_human_agent,0.2644
+TF-IDF + LR,SA-165,change_order-12,MSA,أريد استبدال المنتج المحدد بمنتج آخر في الطلب,change_order,get_refund,0.3526
+TF-IDF + LR,SA-166,change_order-12,Saudi Dialect,أبي أبدل المنتج اللي اخترته بغيره,change_order,get_refund,0.3591
+TF-IDF + LR,SA-167,change_order-12,Spelling Mistakes,ابي ابدل المنتج اللي اخترته بغيره,change_order,get_refund,0.3591
+TF-IDF + LR,SA-170,change_order-13,Saudi Dialect,خلوا الكمية ثلاث بدل قطعتين,change_order,complaint,0.2238
+TF-IDF + LR,SA-171,change_order-13,Spelling Mistakes,خلوا الكميه ثلاث بدل قطعتين,change_order,complaint,0.2282
+TF-IDF + LR,SA-172,change_order-13,Arabic-English Code-switching,Change quantity من 2 إلى 3,change_order,contact_human_agent,0.2383
+TF-IDF + LR,SA-196,get_refund-04,Arabic-English Code-switching,أبي refund على الـ card,get_refund,track_refund,0.4527
+TF-IDF + LR,SA-212,get_refund-08,Arabic-English Code-switching,أبي refund للـ cancelled order,get_refund,cancel_order,0.3818
+TF-IDF + LR,SA-230,get_refund-13,Saudi Dialect,انخصم المبلغ مني مرتين وأبي ترجعون لي المبلغ الزايد,get_refund,payment_issue,0.4353
+TF-IDF + LR,SA-231,get_refund-13,Spelling Mistakes,انخصم المبلغ مني مرتين وابي ترجعون لي المبلغ الزايد,get_refund,payment_issue,0.4353
+TF-IDF + LR,SA-240,get_refund-15,Arabic-English Code-switching,أبي open refund request جديد,get_refund,track_refund,0.4912
+TF-IDF + LR,SA-241,track_refund-01,MSA,ما حالة طلب استرداد المبلغ الذي قدمته؟,track_refund,get_refund,0.5219
+TF-IDF + LR,SA-243,track_refund-01,Spelling Mistakes,وشصار على طلب استرجاع فلوسي؟,track_refund,get_refund,0.5075
+TF-IDF + LR,SA-257,track_refund-05,MSA,قدمت طلب استرداد الأسبوع الماضي، أين وصل؟,track_refund,get_refund,0.3494
+TF-IDF + LR,SA-268,track_refund-07,Arabic-English Code-switching,ليش الـ refund متأخر؟,track_refund,get_refund,0.4212
+TF-IDF + LR,SA-270,track_refund-08,Saudi Dialect,متى يكتمل استرجاع المبلغ؟,track_refund,get_refund,0.4137
+TF-IDF + LR,SA-271,track_refund-08,Spelling Mistakes,متىيكتمل استرجاع المبلغ؟,track_refund,get_refund,0.4573
+TF-IDF + LR,SA-273,track_refund-09,MSA,هل ما زال طلب استرداد المبلغ قيد المعالجة؟,track_refund,get_refund,0.492
+TF-IDF + LR,SA-277,track_refund-10,MSA,أين وصل استرداد الطلب رقم 402؟,track_refund,get_refund,0.4214
+TF-IDF + LR,SA-278,track_refund-10,Saudi Dialect,وش وضع استرجاع الطلب رقم 402؟,track_refund,get_refund,0.4129
+TF-IDF + LR,SA-279,track_refund-10,Spelling Mistakes,وشوضع استرجاع الطلب رقم 402؟,track_refund,get_refund,0.4074
+TF-IDF + LR,SA-285,track_refund-12,MSA,هل اكتملت إعادة المبلغ إلى بطاقتي؟,track_refund,payment_issue,0.3785
+TF-IDF + LR,SA-286,track_refund-12,Saudi Dialect,خلص استرجاع المبلغ لبطاقتي؟,track_refund,get_refund,0.476
+TF-IDF + LR,SA-287,track_refund-12,Spelling Mistakes,خلصاسترجاع المبلغ لبطاقتي؟,track_refund,get_refund,0.3844
+TF-IDF + LR,SA-288,track_refund-12,Arabic-English Code-switching,هل refund to card completed؟,track_refund,get_refund,0.3271
+TF-IDF + LR,SA-289,track_refund-13,MSA,أريد تحديثًا بشأن استرداد المبلغ المعلق,track_refund,get_refund,0.3746
+TF-IDF + LR,SA-298,track_refund-15,Saudi Dialect,ليش طلب استرجاع فلوسي واقف؟,track_refund,get_refund,0.7204
+TF-IDF + LR,SA-299,track_refund-15,Spelling Mistakes,ليشطلب استرجاع فلوسي واقف؟,track_refund,get_refund,0.7255
+TF-IDF + LR,SA-365,complaint-02,MSA,أنا مستاء من تعامل موظف التوصيل,complaint,contact_human_agent,0.3199
+TF-IDF + LR,SA-370,complaint-03,Saudi Dialect,وصلني المنتج بحالة شينة وأبي أشتكي,complaint,get_refund,0.3627
+TF-IDF + LR,SA-371,complaint-03,Spelling Mistakes,وصلني المنتج بحاله شينه وابي اشتكي,complaint,get_refund,0.3776
+TF-IDF + LR,SA-374,complaint-04,Saudi Dialect,أبي أشتكي من تأخير ردودكم,complaint,track_order,0.228
+TF-IDF + LR,SA-375,complaint-04,Spelling Mistakes,ابي اشتكي من تاخير ردودكم,complaint,track_order,0.228
+TF-IDF + LR,SA-389,complaint-08,MSA,أريد الشكوى من عدم الالتزام بالموعد,complaint,track_order,0.3534
+TF-IDF + LR,SA-390,complaint-08,Saudi Dialect,أبي أشتكي لأنكم ما التزمتوا بالموعد,complaint,track_order,0.2709
+TF-IDF + LR,SA-391,complaint-08,Spelling Mistakes,ابي اشتكي لانكم ما التزمتوا بالموعد,complaint,track_order,0.2709
+TF-IDF + LR,SA-397,complaint-10,MSA,أريد الإبلاغ عن تصرف غير مهني من الموظف,complaint,contact_human_agent,0.4171
+TF-IDF + LR,SA-398,complaint-10,Saudi Dialect,أبي أشتكي من تصرف الموظف,complaint,contact_human_agent,0.5493
+TF-IDF + LR,SA-399,complaint-10,Spelling Mistakes,ابي اشتكي من تصرف الموظف,complaint,contact_human_agent,0.5493
+TF-IDF + LR,SA-400,complaint-10,Arabic-English Code-switching,أبي report unprofessional staff,complaint,contact_human_agent,0.2331
+TF-IDF + LR,SA-412,complaint-13,Arabic-English Code-switching,Customer service attitude سيئ وأبي complaint,complaint,contact_human_agent,0.338
+TF-IDF + LR,SA-414,complaint-14,Saudi Dialect,أبي أشتكي من طريقة تعاملكم مع مشكلتي,complaint,contact_human_agent,0.3416
+TF-IDF + LR,SA-415,complaint-14,Spelling Mistakes,ابي اشتكي من طريقه تعاملكم مع مشكلتي,complaint,contact_human_agent,0.357
+TF-IDF + LR,SA-418,complaint-15,Saudi Dialect,أبي أشتكي لأن المعلومات اللي عطيتوني غلط,complaint,cancel_order,0.2235
+TF-IDF + LR,SA-419,complaint-15,Spelling Mistakes,ابي اشتكي لان المعلومات اللي عطيتوني غلط,complaint,cancel_order,0.2235
+TF-IDF + LR,SA-461,contact_human_agent-11,MSA,أحتاج مساعدة من إنسان وليس مساعدًا آليًا,contact_human_agent,cancel_order,0.2337
+TF-IDF + LR,SA-462,contact_human_agent-11,Saudi Dialect,أبي إنسان يساعدني مو مساعد آلي,contact_human_agent,cancel_order,0.1866
+TF-IDF + LR,SA-463,contact_human_agent-11,Spelling Mistakes,ابي انسان يساعدني مو مساعد الي,contact_human_agent,cancel_order,0.1866
+MARBERTv2,SA-028,track_order-07,Arabic-English Code-switching,وين ألقى tracking number؟,track_order,contact_human_agent,0.4386
+MARBERTv2,SA-044,track_order-11,Arabic-English Code-switching,أقدر أتابع shipment tracking؟,track_order,contact_human_agent,0.2928
+MARBERTv2,SA-052,track_order-13,Arabic-English Code-switching,وش order status لطلب 245؟,track_order,track_refund,0.4186
+MARBERTv2,SA-137,change_order-05,MSA,أريد حذف قطعة واحدة من طلبي دون إلغائه,change_order,cancel_order,0.335
+MARBERTv2,SA-138,change_order-05,Saudi Dialect,أبي أشيل قطعة من الطلب بس ما ألغيه,change_order,cancel_order,0.3518
+MARBERTv2,SA-139,change_order-05,Spelling Mistakes,ابي اشيل قطعه من الطلب بس ما الغيه,change_order,cancel_order,0.3669
+MARBERTv2,SA-140,change_order-05,Arabic-English Code-switching,أبي remove item بدون cancel order,change_order,cancel_order,0.4629
+MARBERTv2,SA-240,get_refund-15,Arabic-English Code-switching,أبي open refund request جديد,get_refund,track_refund,0.4069
+MARBERTv2,SA-241,track_refund-01,MSA,ما حالة طلب استرداد المبلغ الذي قدمته؟,track_refund,get_refund,0.4364
+MARBERTv2,SA-256,track_refund-04,Arabic-English Code-switching,أبي track refund الحالي,track_refund,get_refund,0.4373
+MARBERTv2,SA-258,track_refund-05,Saudi Dialect,طلبت ترجيع فلوسي الأسبوع اللي فات، وش صار؟,track_refund,get_refund,0.3538
+MARBERTv2,SA-259,track_refund-05,Spelling Mistakes,طلبت ترجيع فلوسي الاسبوع اللي فات، وش صار؟,track_refund,get_refund,0.3538
+MARBERTv2,SA-289,track_refund-13,MSA,أريد تحديثًا بشأن استرداد المبلغ المعلق,track_refund,get_refund,0.3977
+MARBERTv2,SA-298,track_refund-15,Saudi Dialect,ليش طلب استرجاع فلوسي واقف؟,track_refund,get_refund,0.38
+MARBERTv2,SA-299,track_refund-15,Spelling Mistakes,ليشطلب استرجاع فلوسي واقف؟,track_refund,get_refund,0.4243
+MARBERTv2,SA-327,payment_issue-07,Spelling Mistakes,سحبتوامبلغ الطلب مرتين,payment_issue,get_refund,0.2884
+MARBERTv2,SA-376,complaint-04,Arabic-English Code-switching,أبي complaint عن slow responses,complaint,contact_human_agent,0.3411
+MARBERTv2,SA-384,complaint-06,Arabic-English Code-switching,أبي file complaint عن packaging,complaint,contact_human_agent,0.3423
+MARBERTv2,SA-385,complaint-07,MSA,أشعر بعدم الرضا عن تجربة الشراء,complaint,cancel_order,0.1995
+MARBERTv2,SA-392,complaint-08,Arabic-English Code-switching,أبي complaint عن missed deadline,complaint,contact_human_agent,0.2988
+MARBERTv2,SA-394,complaint-09,Saudi Dialect,أبي أصعّد شكواي على الخدمة,complaint,contact_human_agent,0.2278
+MARBERTv2,SA-395,complaint-09,Spelling Mistakes,ابي اصعّد شكواي على الخدمه,complaint,contact_human_agent,0.2536
+MARBERTv2,SA-396,complaint-09,Arabic-English Code-switching,أبي escalate complaint عن service,complaint,contact_human_agent,0.4814
+MARBERTv2,SA-397,complaint-10,MSA,أريد الإبلاغ عن تصرف غير مهني من الموظف,complaint,contact_human_agent,0.4053
+MARBERTv2,SA-400,complaint-10,Arabic-English Code-switching,أبي report unprofessional staff,complaint,contact_human_agent,0.4073
+MARBERTv2,SA-405,complaint-12,MSA,أريد تقديم شكوى رسمية على المتجر,complaint,contact_human_agent,0.3582
+MARBERTv2,SA-406,complaint-12,Saudi Dialect,أبي أرفع شكوى رسمية على المتجر,complaint,contact_human_agent,0.2299
+MARBERTv2,SA-407,complaint-12,Spelling Mistakes,ابي ارفع شكوى رسميه على المتجر,complaint,contact_human_agent,0.2261
+MARBERTv2,SA-408,complaint-12,Arabic-English Code-switching,أبي submit formal complaint على المتجر,complaint,contact_human_agent,0.2822
+MARBERTv2,SA-416,complaint-14,Arabic-English Code-switching,أبي complaint عن issue handling,complaint,contact_human_agent,0.442
+MARBERTv2,SA-420,complaint-15,Arabic-English Code-switching,أبي file complaint عن misleading info,complaint,contact_human_agent,0.4989
+MARBERTv2,SA-440,contact_human_agent-05,Arabic-English Code-switching,فيه available agent الحين؟,contact_human_agent,track_order,0.3582
+GPT-4o mini,SA-148,change_order-07,Arabic-English Code-switching,أبي reschedule delivery للطلب,change_order,contact_human_agent,
+GPT-4o mini,SA-204,get_refund-06,Arabic-English Code-switching,وصل wrong item وأبي refund,get_refund,cancel_order,
+GPT-4o mini,SA-209,get_refund-08,MSA,أرجو استرداد رسوم الطلب الملغى,get_refund,cancel_order,
+GPT-4o mini,SA-212,get_refund-08,Arabic-English Code-switching,أبي refund للـ cancelled order,get_refund,cancel_order,
+GPT-4o mini,SA-220,get_refund-10,Arabic-English Code-switching,Missing item وأبي refund لقيمته,get_refund,cancel_order,
+GPT-4o mini,SA-224,get_refund-11,Arabic-English Code-switching,Order not received وأبي refund,get_refund,cancel_order,
+GPT-4o mini,SA-229,get_refund-13,MSA,أريد استرداد المبلغ الذي خُصم مني مرتين,get_refund,payment_issue,
+GPT-4o mini,SA-230,get_refund-13,Saudi Dialect,انخصم المبلغ مني مرتين وأبي ترجعون لي المبلغ الزايد,get_refund,payment_issue,
+GPT-4o mini,SA-231,get_refund-13,Spelling Mistakes,انخصم المبلغ مني مرتين وابي ترجعون لي المبلغ الزايد,get_refund,payment_issue,
+GPT-4o mini,SA-232,get_refund-13,Arabic-English Code-switching,انخصم المبلغ مرتين وأبي refund للزيادة,get_refund,payment_issue,
+GPT-4o mini,SA-251,track_refund-03,Spelling Mistakes,وافقتمعلى طلب ترجيع المبلغ؟,track_refund,get_refund,
+GPT-4o mini,SA-307,payment_issue-02,Spelling Mistakes,انخصمالمبلغ بس الطلب ما اكتمل,payment_issue,cancel_order,
