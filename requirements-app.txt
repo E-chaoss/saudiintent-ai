@@ -1,0 +1,7 @@
+# Task 6: web demo (Gradio). Proposed in docs/decisions/0004-demo-stack.md
+-r requirements.txt
+gradio>=5.0
+joblib>=1.3
+python-dotenv>=1.0
+# For the MARBERTv2 backend also install: -r requirements-marbert.txt
+# For the GPT-4o mini backend also install: openai pydantic

@@ -1,0 +1,29 @@
+case_id,type,text,expected_intent,note
+F01,functional,متى يوصل طلبي رقم 7781؟,track_order,dialect + order number
+F02,functional,أود الاستعلام عن موعد وصول الشحنة,track_order,MSA
+F03,functional,where is my order يا جماعة,track_order,code-switching
+F04,functional,ابغى الغي الاوردر,cancel_order,dialect + English loanword
+F05,functional,لا أرغب في الطلب بعد الآن، الرجاء إلغاؤه,cancel_order,MSA
+F06,functional,cancel الطلب الله يعافيكم,cancel_order,code-switching
+F07,functional,ابي ابدل المقاس في طلبي,change_order,dialect
+F08,functional,أرغب في حذف منتج من الطلب,change_order,MSA
+F09,functional,ابي ارجع فلوسي,get_refund,dialect
+F10,functional,اريد استرجاع المبلغ اللي دفعته,get_refund,dialect
+F11,functional,طلبت استرجاع من اسبوع وللحين ما وصلني شي,track_refund,dialect
+F12,functional,ما هي حالة طلب الاسترداد الخاص بي؟,track_refund,MSA
+F13,functional,انخصم المبلغ مرتين من حسابي,payment_issue,dialect
+F14,functional,the payment failed وش السالفة,payment_issue,code-switching
+F15,functional,ابي اقدم شكوى على المندوب,complaint,dialect
+F16,functional,تعاملكم سيء جدا وأرغب في تقديم بلاغ,complaint,MSA
+F17,functional,ابي اكلم احد من خدمة العملاء,contact_human_agent,dialect
+F18,functional,حولني على موظف حقيقي,contact_human_agent,dialect
+F19,functional,ويين وصصل طلبيي,track_order,spelling mistakes
+F20,functional,ابيي الغيي الطلبب,cancel_order,spelling mistakes
+E01,edge,,,empty message: app must show a warning
+E02,edge,   ,,spaces only: app must show a warning
+E03,edge,ــــ,,tatweel only: empty after normalization
+E04,edge,مرحبا,,greeting with no intent: any intent but no crash
+E05,edge,😡😡😡 وين طلبي,track_order,emojis
+E06,edge,WHERE IS MY ORDER,track_order,English only
+E07,edge,وين طلبي ١٢٣٤٥,track_order,Arabic-Indic digits
+E08,edge,LONG_TEXT,,over 1000 characters: app must show a warning
